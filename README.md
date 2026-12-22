@@ -56,13 +56,15 @@ I'm a Computer Science and Engineering student passionate about software develop
 **Backend & Database**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,mongodb,sqlserver" />
+  <img src="https://skillicons.dev/icons?i=nodejs,mongodb,mysql" />
+  <img src="https://jsdelivr.net" height="48" />
 </p>
 
 **Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyternotebook" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://jsdelivr.net" height="48" />
 </p>
 
 ---
