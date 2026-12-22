@@ -56,14 +56,14 @@ I'm a Computer Science and Engineering student passionate about software develop
 **Backend & Database**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,mongodb,mysql,anaconda" />
+  <img src="https://skillicons.dev/icons?i=nodejs,mongodb,mysql" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" />
 </p>
 
 **Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="48" height="48" />
 </p>
 
